@@ -1,0 +1,50 @@
+# Raw dataset folders (not inside data/raw)
+SROIE2019/
+batch_1/
+batch_2/
+batch_3/
+archive/
+*.zip
+
+# Virtual environment
+venv/
+env/
+
+# Data (too large for git)
+data/raw/
+data/processed/ocr_outputs/
+data/processed/features/
+data/processed/extractions/
+
+# Keep labels.csv structure
+!data/processed/labels.csv
+
+# Models (large binary files)
+models/*.pth
+models/*.pkl
+models/*.joblib
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# MLflow
+mlruns/
+
+# Temp files
+temp_*
+temp_uploads/
+*.tmp
