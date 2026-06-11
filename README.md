@@ -1,6 +1,6 @@
 # Intelligent Document Processing Pipeline
 
-End-to-end system for automated document classification, entity extraction, validation, and anomaly detection — processing invoices, receipts, letters, forms, and memos from raw images to structured data.
+End-to-end system for automated document classification, entity extraction, validation, and anomaly detection by processing invoices, receipts, letters, forms, and memos from raw images to structured data.
 
 ## Pipeline Architecture
 
